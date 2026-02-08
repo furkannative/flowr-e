@@ -1,0 +1,57 @@
+{
+  "tailwindCSS.experimental.classRegex": [
+    // Standard className patterns
+    ["(?:className|class)\\s*[=:]\\s*[\"'`]([^\"'`]+)[\"'`]"],
+    ["(?:className|class)\\s*[=:]\\s*\\{([^}]+)\\}"],
+
+    // Utility functions
+    ["(?:cn|clsx|classNames)\\s*\\(([^)]*)\\)", "[\"'`]([^\"'`]*)[\"'`]"],
+
+    // tailwind-variants patterns - more comprehensive
+    ["tv\\s*\\(([\\s\\S]*?)\\)", "[\"'`]([^\"'`]*)[\"'`]"],
+    ["cva\\s*\\(([\\s\\S]*?)\\)", "[\"'`]([^\"'`]*)[\"'`]"],
+
+    // Array patterns
+    [
+      "\\[([^\\]]*(?:[\"'`][^\"'`]*[\"'`])[^\\]]*)\\]",
+      "[\"'`]([^\"'`]*)[\"'`]"
+    ],
+
+    // Object/JSON patterns
+    ["\\{([^}]*(?:[\"'`][^\"'`]*[\"'`])[^}]*)\\}", "[\"'`]([^\"'`]*)[\"'`]"],
+
+    // Template literals
+    ["`([^`]*)`", "([a-zA-Z0-9\\-_\\s:/]+)"],
+
+    // Ternary operators
+    ["\\?\\s*[\"'`]([^\"'`]+)[\"'`]"],
+    [":\\s*[\"'`]([^\"'`]+)[\"'`]"],
+
+    // All string literals in TS/JS/TSX/JSX files
+    [
+      "[\"'`]([^\"'`]*(?:absolute|relative|fixed|sticky|static|block|inline|flex|grid|hidden|visible|bg-|text-|border-|rounded-|p-|m-|w-|h-|items-|justify-|gap-|ring-|shadow-|hover:|focus:|group-|disabled:|sm:|md:|lg:|xl:|2xl:|before:|after:|placeholder:|selection:)[^\"'`]*)[\"'`]"
+    ]
+  ],
+  "tailwindCSS.includeLanguages": {
+    "typescript": "javascript",
+    "typescriptreact": "javascript",
+    "javascript": "javascript",
+    "javascriptreact": "javascript"
+  },
+  "editor.quickSuggestions": {
+    "strings": "on",
+    "comments": "off",
+    "other": "on"
+  },
+  "editor.inlineSuggest.enabled": true,
+  "css.validate": false,
+  "tailwindCSS.emmetCompletions": true,
+  "tailwindCSS.validate": true,
+  "tailwindCSS.lint.cssConflict": "warning",
+  "tailwindCSS.showPixelEquivalents": true,
+  "tailwindCSS.rootFontSize": 16,
+  "tailwindCSS.hovers": true,
+  "tailwindCSS.suggestions": true,
+  "tailwindCSS.colorDecorators": true,
+  "tailwindCSS.inspectPort": null
+}
