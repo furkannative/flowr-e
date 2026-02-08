@@ -18,7 +18,6 @@ import * as Label from "@/components/ui/label";
 
 export default function RegisterPage() {
   const [showPassword, setShowPassword] = React.useState(false);
-  const uniqueId = React.useId();
   return (
     <div className="flex w-full flex-col items-center md:w-[540px] lg:w-[380px]">
       <div className="flex w-full flex-col items-center px-5 lg:px-0">

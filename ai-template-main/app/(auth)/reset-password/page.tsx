@@ -45,7 +45,7 @@ export default function ResetPasswordPage() {
         </div>
         <Hint.Root className='flex items-center w-full mb-2'>
             <Hint.Icon as={RiInformationFill}/>
-            Enter the email with which you've registered.
+            Enter the email with which you&apos;ve registered.
         </Hint.Root>
         <Button.Root size='small' variant='neutral' mode='filled' className='w-full bg-green-600 text-white text-sm font-medium tracking-spacing-tiny-2 hover:bg-green-500 focus:shadow-button-green-focus cursor-pointer'>Reset password</Button.Root>
       </div>

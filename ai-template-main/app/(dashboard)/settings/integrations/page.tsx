@@ -4,7 +4,6 @@ import { useSidebar } from "@/contexts/sidebar-context";
 import * as Button from "@/components/ui/button";
 import * as Input from "@/components/ui/input";
 import * as Switch from "@/components/ui/switch";
-import Link from "next/link";
 import {
   RiMenu3Line,
   RiSettingsLine,
@@ -15,7 +14,6 @@ import {
   RiCalendarLine,
   RiMessageLine,
   RiFileListLine,
-  RiCustomerServiceLine,
   RiAddLine,
   RiGridLine,
   RiFilterLine,

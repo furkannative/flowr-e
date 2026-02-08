@@ -4,13 +4,6 @@ import * as Button from "@/components/ui/button";
 import Link from "next/link";
 import {
   RiMenu3Line,
-  RiDashboardLine,
-  RiArrowUpSLine,
-  RiArrowDownSLine,
-  RiArrowRightSLine,
-  RiTimeLine,
-  RiMoneyDollarCircleLine,
-  RiFlashlightLine,
   RiDownloadLine,
   RiMailLine,
   RiAddLine,

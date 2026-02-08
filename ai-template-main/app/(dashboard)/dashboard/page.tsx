@@ -129,7 +129,7 @@ export default function DashboardPage() {
             Show Completed
           </button>
           <button className="text-text-soft-400 hover:text-text-strong-950 transition-colors">
-            Don't Show Again
+            Don&apos;t Show Again
           </button>
           <button className="text-text-soft-400 hover:text-text-strong-950 transition-colors flex items-center gap-1">
             Remind Me Later

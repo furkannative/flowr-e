@@ -2,7 +2,6 @@
 import * as React from "react";
 import { useSidebar } from "@/contexts/sidebar-context";
 import * as Button from "@/components/ui/button";
-import * as Input from "@/components/ui/input";
 import Link from "next/link";
 import {
   RiMenu3Line,
@@ -11,7 +10,6 @@ import {
   RiShareLine,
   RiCalendarLine,
   RiAddLine,
-  RiArrowRightSLine,
   RiBarChartBoxLine,
   RiMoneyDollarCircleLine,
   RiLightbulbLine,

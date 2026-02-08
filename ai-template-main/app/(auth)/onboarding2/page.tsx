@@ -8,10 +8,6 @@ import * as Select from "@/components/ui/select";
 import {
   RiArrowRightLine,
   RiArrowLeftLine,
-  RiBuildingLine,
-  RiTeamLine,
-  RiUserLine,
-  RiSettingsLine,
   RiCheckLine,
   RiAddLine,
 } from "@remixicon/react";
@@ -187,7 +183,7 @@ export default function Onboarding2Page() {
                   <p className="text-red-500 text-xs">{errors.companyWebsite}</p>
                 )}
                 <p className="text-text-soft-400 text-xs font-medium">
-                  We'll use this to enrich company data
+                  We&apos;ll use this to enrich company data
                 </p>
               </div>
 
@@ -382,7 +378,7 @@ export default function Onboarding2Page() {
         {step === 3 && (
           <div className="w-full">
             <h1 className="text-text-strong-950 tracking-spacing-tiny-1 mb-6 text-2xl font-semibold">
-              What's your role at {companyName || "your company"}?
+              What&apos;s your role at {companyName || "your company"}?
             </h1>
 
             <div className="md:shadow-complex border-faded-lighter mb-6 flex w-full flex-col gap-3 rounded-3xl border-t border-r border-l p-6 shadow-none md:border-t-0 md:border-r-0 md:border-l-0">
@@ -502,7 +498,7 @@ export default function Onboarding2Page() {
               Connect your tools
             </h1>
             <p className="text-text-soft-400 tracking-spacing-tiny-2 mb-6 text-sm font-medium">
-              We'll analyze your automation coverage
+              We&apos;ll analyze your automation coverage
             </p>
 
             <div className="md:shadow-complex border-faded-lighter mb-6 flex w-full flex-col gap-4 rounded-3xl border-t border-r border-l p-6 shadow-none md:border-t-0 md:border-r-0 md:border-l-0">
@@ -521,7 +517,7 @@ export default function Onboarding2Page() {
                   AUTOMATION TOOLS (Recommended)
                 </h3>
                 <p className="text-text-soft-400 mb-4 text-xs font-medium">
-                  We'll detect your existing automations
+                  We&apos;ll detect your existing automations
                 </p>
                 <div className="space-y-3">
                   {["Zapier", "Make (Integromat)", "n8n"].map((tool) => (
